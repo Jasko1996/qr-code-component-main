@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Outfit:wght@100..900&display=swap" rel="stylesheet">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  
+  <title>Frontend Mentor | QR code component</title>
+
+  
+  <style>
+    html, body{
+      height: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: "Outfit", sans-serif;
+      font-size: 15px;
+      font-weight: 400;
+      background-color: hsl(216, 15%, 48%);
+      margin: 0;
+    }
+    .container{
+      height: 650px;
+      width: 400px;
+      background-color: white;
+      border-radius: 20px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-evenly;
+      
+      overflow: hidden;
+      padding: 20px;
+    }
+    img{
+      border-radius: 15px;
+      object-fit: cover;
+      
+    }
+    h1{
+      font-weight: 700;
+      padding-left: 20px;
+      color: hsl(218, 44%, 22%);
+      margin: 0;
+      margin-top: 20px;
+    }
+    p{
+      color:hsl(216, 15%, 48%);
+      padding-left: 20px;
+      padding-right: 30px;
+      font-size: 20px;
+    }
+    p{
+      text-indent: 10px
+    }
+    .center, .left{
+      display: block;
+      width: 100%;
+    }
+    .center{
+      text-align: center;
+    }
+    
+  </style>
+</head>
+<body>
+  <div class="container">
+    <img src="./images/image-qr-code.png">
+    <h1>Improve your front-end skills by building projects</h1>
+
+    <p><span class="left">Scan the QR code to visit Frontend <br>Mentor and take your coding skills to<br></span> <span class="center">the next level</span></p>
+  
+    <div class="attribution">
+      Challenge by <a href="https://www.frontendmentor.io?ref=challenge" target="_blank">Frontend Mentor</a>. 
+      Coded by <a href="">Jasir Krasniqi</a>.
+    </div>
+  </div>
+</body>
+</html>
